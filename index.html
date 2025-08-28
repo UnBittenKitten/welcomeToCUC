@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centro Universitario de la Costa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Encabezado -->
+    <header>
+        <h1>Centro Universitario de la Costa</h1>
+        <p><em>Formando líderes para un mejor futuro</em></p>
+        <nav>
+            <ul>
+                <li><a href="#programas">Programas</a></li>
+                <li><a href="#vida">Vida Universitaria</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero de bienvenida -->
+    <section class="hero">
+        <h2>Bienvenid@ al Campus</h2>
+        <p><b>Estudia, descubre</b> y <u>crece con nosotros</u>.</p>
+        <img src="http://www.cuc.udg.mx/sites/default/files/fotos_cucosta_14_0.jpg" alt="Campus CUC" width="600">
+    </section>
+
+    <!-- Comunidad Estudiantil -->
+<section id="comunidad">
+    <h2>Nuestra Comunidad</h2>
+    <p>El Centro Universitario de la Costa (CUC) alberga a más de <strong>8,000 estudiantes</strong> comprometidos con la excelencia académica y el desarrollo integral. Nuestro campus promueve un entorno inclusivo donde los estudiantes de diversas disciplinas colaboran, aprenden y crecen juntos.</p>
+    
+    <div class="stats">
+        <div class="stat">
+            <h3>8,000+</h3>
+            <p>Estudiantes activos</p>
+        </div>
+        <div class="stat">
+            <h3>20,000+</h3>
+            <p>Egresados</p>
+        </div>
+        <div class="stat">
+            <h3>35+</h3>
+            <p>Programas Académicos</p>
+        </div>
+        <div class="stat">
+            <h3>50+</h3>
+            <p>Proyectos de investigación activos</p>
+        </div>
+    </div>
+
+    <p>Nuestros egresados destacan en diversos ámbitos profesionales y académicos, contribuyendo al desarrollo regional y global. La formación integral que ofrece el CUC permite a nuestros estudiantes convertirse en líderes, innovadores y ciudadanos responsables.</p>
+    
+    <img src="http://www.cuc.udg.mx/sites/default/files/adjuntos/mapa_cucosta.jpg" alt="Estudiantes CUC" width="700" style="margin-top:20px; border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+</section>
+
+    <!-- Programas -->
+    <section id="programas">
+        <h2>Nuestros Programas Académicos</h2>
+        <ol>
+            <li>Ingeniería en Computación</li>
+            <li>Medicina</li>
+            <li>Turismo</li>
+            <li>Abogado</li>
+            <li>Administración</li>
+            <li>Arquitectura</li>
+            <li>Artes Visuales para la Expresión Fotográfica</li>
+            <li>Artes Visuales para la Expresión Plástica</li>
+            <li>Biología</li>
+            <li>Ciencias y Artes Culinarias</li>
+            <li>Contaduría Pública</li>
+            <li>Cultura Física y Deportes</li>
+            <li>Diseño para la Comunicación Gráfica</li>
+            <li>Enfermería</li>
+            <li>Ingeniería Civil</li>
+            <li>Ingeniería en Computación</li>
+            <li>Ingeniería en Comunicación Multimedia</li>
+            <li>Ingeniería en Telemática</li>
+            <li>Ingeniería en Videojuegos</li>
+            <li>Médico Cirujano y Partero</li>
+            <li>Nutrición</li>
+            <li>Psicología</li>
+            <li>Turismo</li>
+        </ol>
+    </section>
+
+    <!-- Vida universitaria -->
+    <section id="vida" class="fondos">
+        <h2>Vida Universitaria</h2>
+        <p>El campus cuenta con <i>instalaciones modernas</i>, actividades culturales y deportivas.</p>
+        <ul>
+            <li>Biblioteca central</li>
+            <li>Cafeterías</li>
+            <li>Laboratorios de investigación</li>
+            <li>Gimnasio y canchas deportivas</li>
+            <li>Centro de cómputo</li>
+            <li>Salones de estudio</li>
+            <li>Áreas verdes</li>
+            <li>Reptilario </li>
+        </ul>
+        <div class="img-container">
+            <img src="http://www.cuc.udg.mx/sites/default/files/recorrido_36.jpg" width="600"
+                alt="Logo UdeG">
+        </div>
+    </section>
+
+    <!-- Horario ejemplo -->
+    <main>
+        <h2 id="horarios">Horarios de Clases</h2>
+        <p>(Estas son únicamente sugerencias sobre cómo organizar tus horarios. <br>Toda la información relacionada con los
+            horarios está sujeta a cambios sin previo aviso.)</p>
+        <div class="controls">
+            <label for="career">Carrera:</label>
+            <select id="career" onchange="updateSchedule()">
+                <option value="sistemas">Ing. en Computación</option>
+                <option value="videojuegos">Ing. en Videojuegos</option>
+            </select>
+
+            <label for="semester">Semestre:</label>
+            <select id="semester" onchange="updateSchedule()">
+                <option value="1">1° Semestre</option>
+                <option value="2">2° Semestre</option>
+                <option value="3">3° Semestre</option>
+                <!-- <option value="4">4° Semestre</option>
+        <option value="5">5° Semestre</option>
+        <option value="6">6° Semestre</option>
+        <option value="7">7° Semestre</option>
+        <option value="8">8° Semestre</option>
+        <option value="9">9° Semestre</option>
+        <option value="10">10° Semestre</option> -->
+            </select>
+        </div>
+
+        <table id="schedule">
+            <thead>
+                <tr>
+                    <th></th>
+                    <th>Lunes</th>
+                    <th>Martes</th>
+                    <th>Miércoles</th>
+                    <th>Jueves</th>
+                    <th>Viernes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>15:00 - 17:00</th>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>17:00 - 19:00</th>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+                <tr>
+                    <th>19:00 - 21:00</th>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <!-- Formulario de contacto -->
+    <section id="contacto">
+        <h2>Contacto y Admisiones</h2>
+        <form>
+            <label>Nombre:</label><br>
+            <input type="text" name="nombre"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Mensaje:</label><br>
+            <textarea name="mensaje" rows="4"></textarea><br><br>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Pie -->
+    <footer>
+        <p>&copy; 2025 Centro Universitario de la Costa</p>
+        <p><a href="https://www.udg.mx" target="_blank">Sitio Oficial UDG</a></p>
+    </footer>
+
+    <!-- Script de horarios -->
+    <script>
+        const schedules = {
+            sistemas: {
+                1: {
+                    "15:00 - 17:00": ["Fundamentos de Programación", "Expresión Oral y Escrita", "Fundamentos de Programación", "Expresión Oral y Escrita", ""],
+                    "17:00 - 19:00": ["Introducción a la Ingeniería", "Precalculo", "Introducción a la Ingeniería", "Precalculo", ""],
+                    "19:00 - 21:00": ["Fundamentos de Física", "Lógica Matemática", "Fundamentos de Física", "Lógica Matemática", ""]
+                },
+                2: {
+                    "15:00 - 17:00": ["Programacion Estructurada", "Matematicas Discretas", "Programacion Estructurada", "Matematicas Discretas", "Programacion Estructurada"],
+                    "17:00 - 19:00": ["Calculo Diferencial e Integral", "Administracion", "Calculo Diferencial e Integral", "Administracion", "Calculo Diferencial e Integral"],
+                    "19:00 - 21:00": ["Mecanica", "Circuitos", "Mecanica", "Circuitos", ""]
+                },
+                3: {
+                    "13:00 - 15:00": ["", "Ecuaciones Diferenciales", "", "Ecuaciones Diferenciales", ""],
+                    "15:00 - 17:00": ["Algebra Lineal", "Programacion Orientada a Objetos", "Algebra Lineal", "Programacion Orientada a Objetos", "Administracion de Proyectos Tecnologicos"],
+                    "17:00 - 19:00": ["Sistemas Digitales", "", "Sistemas Digitales", "", "Administracion de Proyectos Tecnologicos"],
+                    "19:00 - 21:00": ["Etica y Legislacion", "", "Etica y Legislacion", "", ""]
+                }
+            },
+            videojuegos: {
+                1: {
+                    "15:00 - 17:00": ["Introducción a la Programación", "Matemáticas Básicas", "Introducción a la Programación", "Expresión Oral y Escrita", ""],
+                    "17:00 - 19:00": ["Historia del Videojuego", "Matemáticas Básicas", "Taller de Creatividad", "Expresión Oral y Escrita", ""],
+                    "19:00 - 21:00": ["Fundamentos de Arte Digital", "", "Fundamentos de Arte Digital", "", ""]
+                },
+                2: {
+                    "15:00 - 17:00": ["Programación Estructurada", "Álgebra", "Programación Estructurada", "Inglés Técnico", "Álgebra"],
+                    "17:00 - 19:00": ["Diseño de Videojuegos I", "Física Básica", "Diseño de Videojuegos I", "Inglés Técnico", "Física Básica"],
+                    "19:00 - 21:00": ["Narrativa Interactiva", "", "Narrativa Interactiva", "", ""]
+                },
+                3: {
+                    "13:00 - 15:00": ["", "Ecuaciones Diferenciales", "", "Ecuaciones Diferenciales", ""],
+                    "15:00 - 17:00": ["Programación Orientada a Objetos", "Álgebra Lineal", "Programación Orientada a Objetos", "Álgebra Lineal", "Gestión de Proyectos de Videojuegos"],
+                    "17:00 - 19:00": ["Gráficas Computacionales I", "", "Gráficas Computacionales I", "", "Gestión de Proyectos de Videojuegos"],
+                    "19:00 - 21:00": ["Ética y Legislación en Videojuegos", "", "Ética y Legislación en Videojuegos", "", ""]
+                }
+            }
+
+        };
+
+        function updateSchedule() {
+            const career = document.getElementById("career").value;
+            const semester = document.getElementById("semester").value;
+            const schedule = schedules[career][semester];
+            const tbody = document.querySelector("#schedule tbody");
+            tbody.innerHTML = "";
+
+            for (let time in schedule) {
+                let row = "<tr><th>" + time + "</th>";
+                for (let i = 0; i < 5; i++) {
+                    row += "<td>" + (schedule[time][i] || "") + "</td>";
+                }
+                row += "</tr>";
+                tbody.innerHTML += row;
+            }
+        }
+
+        // Cargar horario inicial
+        updateSchedule();
+    </script>
+</body>
+
+</html>
